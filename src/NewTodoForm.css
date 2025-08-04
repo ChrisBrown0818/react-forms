@@ -1,0 +1,24 @@
+.new-todo-div{
+    display: flex;
+    justify-content: center;
+}
+
+button .button {
+     box-shadow: 0 12px 16px 0 rgba(rgb(121, 48, 48), rgb(61, 62, 61), rgb(4, 4, 4), .24), 0 6px 20px 0 rgba(rgb(205, 204, 204), green, blue, .19);
+}
+
+
+button {
+    background-color: steelblue;
+    border: none;
+    border-radius: 70%;
+    color: lightcyan;
+    padding: 15px, 32px;
+    text-align: center;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+   
+}
+

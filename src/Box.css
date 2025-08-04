@@ -1,0 +1,11 @@
+.Box {
+    display: flexbox;
+    justify-content: center;
+    text-align: center;
+    
+    
+}
+
+p {
+    margin-top: 2em;
+}
